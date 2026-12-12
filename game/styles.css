@@ -1,0 +1,49 @@
+/* The Ninth Lantern: page frame around the canvas stage. */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #04100f;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 18px;
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(900px 520px at 50% 38%, rgba(255, 176, 84, 0.14), transparent 62%),
+    radial-gradient(1200px 800px at 50% 110%, rgba(18, 92, 86, 0.35), transparent 60%),
+    #04100f;
+}
+
+#stage {
+  width: min(1280px, 100%);
+}
+
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(255, 205, 140, 0.35);
+  border-radius: 14px;
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.65),
+    0 0 0 6px rgba(10, 38, 36, 0.55),
+    0 0 90px rgba(255, 166, 66, 0.12);
+  background: #071918;
+  cursor: crosshair;
+}
+
+#touch-note {
+  margin-top: 10px;
+  text-align: center;
+  color: rgba(238, 220, 184, 0.62);
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
